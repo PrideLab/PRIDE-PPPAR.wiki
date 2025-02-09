@@ -20,12 +20,14 @@ where, $P_{r,i}^s$ are pseudo-range observations; $L_{r,i}^s$ are carrier-phase 
 The geometric distance from the satellite to the receiver in equation $(1)$ can be expressed as
 
 $$
-\rho_r^s=\left|\it{X}^s(t_s)-\it{X}_r(t_r)\right| 
+\begin{cases}
+\rho_r^s=\left|\it{X}^s(t_s)-\it{X}_r(t_r)\right| \tag{2}
+\end{cases}
 $$
 
 where, $t_s$ and $t_r$ are signal transmission time and signal reception time respectively; ${X}^s(t_s)$ and ${X}_r(t_r)$ is the satellite coordinate vector at the signal transmitting time and the receiver coordinate vector at the signal receiving time respectively; |·| represents the vector module length.
 
-The first-order ionospheric delay in equation $\eqref{eq1}$ can be eliminated by the difference between the product of the dual-frequency observations and their frequency squares, while the difference between the two frequency squares is divided by the above equation to keep the geometric distance constant. The ionosphere-free observation equation is then formed
+The first-order ionospheric delay in equation $(1)$ can be eliminated by the difference between the product of the dual-frequency observations and their frequency squares, while the difference between the two frequency squares is divided by the above equation to keep the geometric distance constant. The ionosphere-free observation equation is then formed
 
 $$
 \begin{cases}
@@ -69,10 +71,12 @@ In PPP, the main error sources can be divided into three categories: (1) errors 
 
 #### (1) Satellite ephemeris error and clock error
 
-Satellite ephemeris error refers to the discrepancy between the orbit represented by the satellite ephemeris and the real orbit. For the satellite coordinate vector ${X}^s\left(t_s\right)$ in equation $\eqref{eq2}$, the nominal accuracy of the post precise ephemeris product of IGS (International GNSS Service) is better than 2.5cm. The user can use Lagrange interpolation to calculate the satellite coordinates at the time of signal transmission. The calculation formula of signal transmission time is:
+Satellite ephemeris error refers to the discrepancy between the orbit represented by the satellite ephemeris and the real orbit. For the satellite coordinate vector ${X}^s\left(t_s\right)$ in equation $(2)$, the nominal accuracy of the post precise ephemeris product of IGS (International GNSS Service) is better than 2.5cm. The user can use Lagrange interpolation to calculate the satellite coordinates at the time of signal transmission. The calculation formula of signal transmission time is:
 
 $$
-t_s=t^r+\delta t_r-\tau
+\begin{cases}
+t_s=t^r+\delta t_r-\tau \tag{4}
+\end{cases}
 $$
 
 where $\tau$ is the signal propagation time. It can be calculated by the geometric distance between the satellite and the observation station after correcting various errors, and the geometric distance is related to the satellite coordinates, so iterative calculation is required in this process.
@@ -84,7 +88,9 @@ Satellite clock error can be eliminated or weakened by utilizing precise satelli
 Because the earth-fixed coordinate system is rotating with the rotation of the earth, the earth-fixed coordinate system corresponding to the satellite signal transmitting time and the receiver signal receiving time is different. Therefore, it is necessary to consider this correction to calculate the geometric distance from the satellite to the receiver in the earth-fixed coordinate. Set $\omega$ as the earth rotation angular velocity, and the resulting satellite coordinate change is
 
 $$
-\it{X}^{s\prime}=\it{R}\cdot\it{X}^s
+\begin{cases}
+\it{X}^{s\prime}=\it{R}\cdot\it{X}^s \tag{5}
+\end{cases}
 $$
 
 where, $\it{R}$ is the rotation matrix
@@ -100,7 +106,9 @@ $$
 The correction of corresponding geometric distance is
 
 $$
-\mathrm{\Delta\rho}=\frac{\omega}{c}\left[\it{Y}^s(\it{X}_r-\it{X}^s)-\it{X}^s(\it{Y}_r-\it{Y}^s)\right] 
+\begin{cases}
+\mathrm{\Delta\rho}=\frac{\omega}{c}\left[\it{Y}^s(\it{X}_r-\it{X}^s)-\it{X}^s(\it{Y}_r-\it{Y}^s)\right] \tag{6}
+\end{cases}
 $$
 
 
@@ -109,7 +117,9 @@ $$
 The relativistic effect is caused by the different states (motion speed and gravity potential) of the satellite clock and the receiver clock. The change of clock frequency caused by different velocities is called the special relativity effect, and the change of clock frequency caused by different gravity potentials is called the general relativity effect. Under the combined influence of the special relativity effect and the general relativity effect, the relative clock error occurs between the satellite clock and the receiver clock, and the satellite clock moves faster than the receiver clock. Its constant part can reduce its standard frequency when producing satellite clock. However, the frequency difference between the satellite clock and the receiver clock is related to the operating speed of the satellite and its distance from the earth center, so there are still residuals after the above correction, which can be corrected by the following formula:
 
 $$
-\mathrm{\Delta}\rho_{rel}=-\frac{2}{c}\it{X}^s·\dot{\it{X}^s}
+\begin{cases}
+\mathrm{\Delta}\rho_{rel}=-\frac{2}{c}\it{X}^s·\dot{\it{X}^s} \tag{7}
+\end{cases}
 $$
 
 where $\it{X}^s$ is the coordinate vector of the satellite and $\dot{\it{X}^s}$ is the velocity vector of the satellite. In addition to the frequency drift of satellite clock, the effect of general relativity also includes the delay of the geometric distance caused by the earth's gravitational field, which is called gravitational delay. The corresponding correction can refer to relevant paper.
@@ -137,7 +147,9 @@ As mentioned above, to eliminate and weaken the influence of ionospheric delay, 
 The troposphere is the lower part of the atmosphere and is non-dispersive at frequencies above 15 GHz. Tropospheric delay can be divided into dry component and wet component. The common method of tropospheric delay correction in PPP is to correct the tropospheric delay by using the model as a priori value, estimate the residual tropospheric delay as piecewise constant or random walk noise, and map it to the direction of satellite signal propagation path through mapping function. Tropospheric delay can be expressed as:
 
 $$
-\mathrm{\Delta}\rho_{trop}=ZTD_{dry}·Mdry+ZTDwet·Mwet
+\begin{cases}
+\mathrm{\Delta}\rho_{trop}=ZTD_{dry}·Mdry+ZTDwet·Mwet \tag{8}
+\end{cases}
 $$
 
 where, $ZTD_{dry/wet}$ is the zenith tropospheric dry/wet component delay and $M_{dry/wet}$ is the dry/wet component mapping function.
@@ -154,7 +166,7 @@ At present, the main algorithms for compensating multipath delay are sidereal fi
 
 #### (1) Receiver clock error
 
-Because the receiver generally adopts quartz clock, its stability is worse than satellite clock, so the polynomial fitting method is generally not applicable. Instead, the receiver clock of each observation epoch is treated as an unknown parameter. In the process of processing, the receiver clock error is usually regarded as a group of white noise. It should be noted that unlike the calculation of satellite position, the receiver clock error in equation $\eqref{eq1}$ of the original observation method needs to be closely estimated, because in the calculation of satellite position, the measurement error is multiplied by the satellite operating speed of 3.9km/s, and the influence of measurement error on geometric distance needs to be multiplied by the vacuum speed of light.
+Because the receiver generally adopts quartz clock, its stability is worse than satellite clock, so the polynomial fitting method is generally not applicable. Instead, the receiver clock of each observation epoch is treated as an unknown parameter. In the process of processing, the receiver clock error is usually regarded as a group of white noise. It should be noted that unlike the calculation of satellite position, the receiver clock error in equation $(1)$ of the original observation method needs to be closely estimated, because in the calculation of satellite position, the measurement error is multiplied by the satellite operating speed of 3.9km/s, and the influence of measurement error on geometric distance needs to be multiplied by the vacuum speed of light.
 
 #### (2) Tidal correction
 
@@ -170,7 +182,7 @@ The phase center of the receiver antenna is not fixed, and its instantaneous pha
 
 ## **Undifferenced ambiguity resolution**
 
-The hardware delay term in equation $\eqref{eq1}$ includes two parts which are the time-invariant part and the time-varying part, i.e.,
+The hardware delay term in equation $(1)$ includes two parts which are the time-invariant part and the time-varying part, i.e.,
 
 $$
 \begin{cases}
@@ -186,10 +198,10 @@ where, $\ast$ is a wildcard character representing observations of different fre
 Another commonly used combined observation in PPP is Melbourne-Wübbena combination.
 
 $$
-\begin{align}
+\begin{cases}
 L_{r,m}^s&=\lambda_w\left(\frac{L_{r,1}^s}{\lambda_1}-\frac{L_{r,2}^s}{\lambda_2}\right)-\lambda_n\left(\frac{P_{r,1}^s}{\lambda_1}-\frac{P_{r,2}^s}{\lambda_2}\right)\\
-&=\lambda_w\left(N_{r,w}^s+\frac{b_{r,1}-b_1^s}{\lambda_1}-\frac{b_{r,2}-b_2^s}{\lambda_2}\right)-\lambda_n\left(\frac{d_{r,1}-d_1^s}{\lambda_1}+\frac{d_{r,2}-d_2^s}{\lambda_2}\right)
-\end{align}
+&=\lambda_w\left(N_{r,w}^s+\frac{b_{r,1}-b_1^s}{\lambda_1}-\frac{b_{r,2}-b_2^s}{\lambda_2}\right)-\lambda_n\left(\frac{d_{r,1}-d_1^s}{\lambda_1}+\frac{d_{r,2}-d_2^s}{\lambda_2}\right) \tag{10}
+\end{cases}
 $$
 
 $\lambda_w=\frac{c}{f_1-f_2}$ and $\lambda_n=\frac{c}{f_1+f_2}$ are the wide-lane wavelength and narrow-lane wavelength respectively; $N_{r,w}^s=N_{r,1}^s-N_{r,2}^s$ is the ambiguity of wide-lane. M-W combination eliminates ionospheric delay, geometric distance from satellite to receiver, satellite clock and receiver clock. It is only affected by multipath effect, measurement noise and hardware delay. Because the wide-lane wavelength $\lambda_w$ is up to 86cm, it is easy to determine its integer ambiguity, that is, the wide lane ambiguity is solved through M-W combination $L_{r,m}^s$. The corresponding receiver phase deviation and satellite phase deviation are
@@ -201,7 +213,7 @@ b_w^s&=\lambda_w\left(\frac{b_1^s}{\lambda_1}-\frac{b_2^s}{\lambda_2}\right)-\la
 \end{cases}
 $$
 
-After the ambiguity of wide-lane is resolved through M-W combination, we can substitute $N_{r,2}^s=N_{r,1}^s-\check{N}_{r,w}^s$ into ionosphere-free combination equation $\eqref{eq3}$ which can then be transformed into
+After the ambiguity of wide-lane is resolved through M-W combination, we can substitute $N_{r,2}^s=N_{r,1}^s-\check{N}_{r,w}^s$ into ionosphere-free combination equation $(3)$ which can then be transformed into
 
 $$
 \begin{cases}
@@ -247,7 +259,7 @@ b_n^s&=\mathrm{\Delta}b_0^s-\mathrm{\Delta}d_0^s \tag{14}
 \end{cases}
 $$
 
-After calculating the daily mean value of narrow-lane ambiguity and its phase bias based on UPD model, taking into account equation  $\eqref{eq13}$ , the clock is re-estimated in the ionosphere-free combination (equation $\eqref{eq12}$) , i.e.
+After calculating the daily mean value of narrow-lane ambiguity and its phase bias based on UPD model, taking into account equation  $(13)$ , the clock is re-estimated in the ionosphere-free combination (equation $(12)$) , i.e.
 
 $$
 \begin{cases}
@@ -268,6 +280,6 @@ L_{r,0}^s+c\hat t_F^s-\beta\lambda_2\check N_{r,w}^s+\hat b_n^s=\rho_r^s+ct_{r,F
 \end{cases}
 $$
 
-where, $\hat b_w^s$ and $\hat b_n^s$ are the phase bias products of wide-lane and narrow-lane at the satellite end; $\hat t_F^s$ is the satellite clock product; in equation $\eqref{eq15}$, the $(\delta d_{r,0}-\delta d_0^k-\delta b_{i,0}+\delta b_0^k)$ in the ionosphere-free combined pseudo-range observations is ignored here. The narrow-lane phase bias $b_{r,n}$ at the receiver end will be absorbed by the receiver clock $\delta t_{r,F}$.
+where, $\hat b_w^s$ and $\hat b_n^s$ are the phase bias products of wide-lane and narrow-lane at the satellite end; $\hat t_F^s$ is the satellite clock product; in equation $(15)$, the $(\delta d_{r,0}-\delta d_0^k-\delta b_{i,0}+\delta b_0^k)$ in the ionosphere-free combined pseudo-range observations is ignored here. The narrow-lane phase bias $b_{r,n}$ at the receiver end will be absorbed by the receiver clock $\delta t_{r,F}$.
 
 In the data processing, first fix the wide-lane ambiguity by M-W combination, and then wide-lane integer ambiguity, satellite clock and narrow-lane phase bias are brought into the ionosphere-free combination to fix the narrow-lane ambiguity. 
