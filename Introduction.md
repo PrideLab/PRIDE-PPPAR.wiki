@@ -29,10 +29,10 @@ PRIDE PPP-AR aims at post-processing of multi-GNSS data for the science communit
 1) Receiver clock jump detection and mitigation;
 1) Adoption of the latest IGS conventions: Bias-SINEX, IGS20 reference frame, ORBEX, RINEX 4, etc.;
 1) User-friendly operation and visualization for early-career researchers with lite-version GUI;
-1) Ambiguity-float PPP with backward compatibility from 1994 when selective availablity (SA) was on;;
+1) Ambiguity-float PPP with backward compatibility from 1994 when selective availablity (SA) was on;
 1) Timely data processing with rapid (RAP) products and real-time archived (RTS) products.
-1) Use oceanload correction module supported by Chinese Academy of Surveying and Mapping to enable oceanload correction without oceanload coefficient.
-1) determine whether cross-day ambiguities need to be truncated according to the bias-SINEX file DOCB data block;.
+1) Use oceanload correction module supported by Chinese Academy of Surveying and Mapping to enable oceanload correction without oceanload coefficient;
+1) determine whether cross-day ambiguities need to be truncated according to the bias-SINEX file DOCB data block;
 1) Support multipath modeling and compensation for static measurement stations.
 
 ## **Contact Us**
