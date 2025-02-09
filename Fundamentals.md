@@ -17,13 +17,13 @@ $$
 
 where, $P_{r,i}^s$ are pseudo-range observations; $L_{r,i}^s$ are carrier-phase observations; $\rho_r^s$ is the station-satellite geometric distance; $c$ is the speed of light in vacuum; δtr and δts are the receiver and satellite clock errors, respectively; $\frac{A}{f_i^2}$ denotes the impact of the first-order ionosphere delays; $f_1$ and $f_2$ are the frequencies of $L_1$ and $L_2$; $\lambda_1$ and $\lambda_2$ are the corresponding wavelength; $N_1$ and $N_2$ are integer ambiguities; $d_{r,i}$ and $d_i^s$ denote the pseudo-range bias of the i-th frequency, which is caused by the hardware delay of the receiver and the satellite; $b_{r,i}$ and $b_i^s$ denote the phase bias of the i-th frequency, which is caused by the hardware delay of the receiver and the satellite; for simplicity, high-order ionospheric delay, tropospheric delay, multipath effect and random noise are omitted.
 
-The geometric distance from the satellite to the receiver in equation $\eqref{eq1}$ can be expressed as
+The geometric distance from the satellite to the receiver in equation $(1)$ can be expressed as
 
 $$
-\rho_r^s = \left|\it{X}^s(t_s)-\it{X}_r(t_r)\right|
+\rho_r^s=\left|\it{X}^s(t_s)-\it{X}_r(t_r)\right| 
 $$
 
-where, $t_s$ and $t_r$ are signal transmission time and signal reception time respectively; ${X}^s\left(t_s\right)$ and ${X}_r(t_r)$ is the satellite coordinate vector at the signal transmitting time and the receiver coordinate vector at the signal receiving time respectively; |·| represents the vector module length.
+where, $t_s$ and $t_r$ are signal transmission time and signal reception time respectively; ${X}^s(t_s)$ and ${X}_r(t_r)$ is the satellite coordinate vector at the signal transmitting time and the receiver coordinate vector at the signal receiving time respectively; |·| represents the vector module length.
 
 The first-order ionospheric delay in equation $\eqref{eq1}$ can be eliminated by the difference between the product of the dual-frequency observations and their frequency squares, while the difference between the two frequency squares is divided by the above equation to keep the geometric distance constant. The ionosphere-free observation equation is then formed
 
