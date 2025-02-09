@@ -71,7 +71,7 @@ In PPP, the main error sources can be divided into three categories: (1) errors 
 
 #### (1) Satellite ephemeris error and clock error
 
-Satellite ephemeris error refers to the discrepancy between the orbit represented by the satellite ephemeris and the real orbit. For the satellite coordinate vector ${X}^s\left(t_s\right)$ in equation $(2)$, the nominal accuracy of the post precise ephemeris product of IGS (International GNSS Service) is better than 2.5cm. The user can use Lagrange interpolation to calculate the satellite coordinates at the time of signal transmission. The calculation formula of signal transmission time is:
+Satellite ephemeris error refers to the discrepancy between the orbit represented by the satellite ephemeris and the real orbit. For the satellite coordinate vector ${X}^s(t_s)$ in equation $(2)$, the nominal accuracy of the post precise ephemeris product of IGS (International GNSS Service) is better than 2.5cm. The user can use Lagrange interpolation to calculate the satellite coordinates at the time of signal transmission. The calculation formula of signal transmission time is:
 
 $$
 \begin{cases}
@@ -259,7 +259,7 @@ b_n^s&=\mathrm{\Delta}b_0^s-\mathrm{\Delta}d_0^s \tag{14}
 \end{cases}
 $$
 
-After calculating the daily mean value of narrow-lane ambiguity and its phase bias based on UPD model, taking into account equation  $(13)$ , the clock is re-estimated in the ionosphere-free combination (equation $(12)$) , i.e.
+After calculating the daily mean value of narrow-lane ambiguity and its phase bias based on UPD model, taking into account equation  $(13)$ , the clock is re-estimated in the ionosphere-free combination (equation (12)) , i.e.
 
 $$
 \begin{cases}
