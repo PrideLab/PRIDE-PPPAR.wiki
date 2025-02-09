@@ -268,7 +268,7 @@ P_{r,0}^s=\rho_r^s+c\left(\delta t_{r,F}-\delta t_F^s\right)+(\delta d_{r,0}-\de
 \end{cases}
 $$
 
-where, $\delta t_{r,F}$ and $\delta t_F^s$ are receiver clock error and satellite clock error to be estimated, respectively; $(\delta d_{r,0}-\delta d_0^k-\delta b_{i,0}+\delta b_0^k)$ is the residual term, which will be absorbed into the pseudo-range residual and it can be ignored; the narrow lane phase bias at the receiver end $b_{r,n}$ will be absorbed by the receiver clock error $\delta t_{r,F}$.
+where, $\delta t_{r,F}$ and ${\delta t}\_F^s$ are receiver clock error and satellite clock error to be estimated, respectively; $(\delta d_{r,0}-\delta d_0^k-\delta b_{i,0}+\delta b_0^k)$ is the residual term, which will be absorbed into the pseudo-range residual and it can be ignored; the narrow lane phase bias at the receiver end $b_{r,n}$ will be absorbed by the receiver clock error $\delta t_{r,F}$.
 
 Accordingly, the user's mathematical model for PPP-AR using phase bias/clock model is as follows:
 
@@ -280,6 +280,6 @@ L_{r,0}^s+c\hat t_F^s-\beta\lambda_2\check N_{r,w}^s+\hat b_n^s=\rho_r^s+ct_{r,F
 \end{cases}
 $$
 
-where, $\hat b_w^s$ and $\hat b_n^s$ are the phase bias products of wide-lane and narrow-lane at the satellite end; $\hat t_F^s$ is the satellite clock product; in equation $(15)$, the $(\delta d_{r,0}-\delta d_0^k-\delta b_{i,0}+\delta b_0^k)$ in the ionosphere-free combined pseudo-range observations is ignored here. The narrow-lane phase bias $b_{r,n}$ at the receiver end will be absorbed by the receiver clock $\delta t_{r,F}$.
+where, $\hat b_w^s$ and ${\hat b}\_n^s$ are the phase bias products of wide-lane and narrow-lane at the satellite end; $\hat t_F^s$ is the satellite clock product; in equation $(15)$, the $(\delta d_{r,0}-\delta d_0^k-\delta b_{i,0}+\delta b_0^k)$ in the ionosphere-free combined pseudo-range observations is ignored here. The narrow-lane phase bias $b_{r,n}$ at the receiver end will be absorbed by the receiver clock $\delta t_{r,F}$.
 
 In the data processing, first fix the wide-lane ambiguity by M-W combination, and then wide-lane integer ambiguity, satellite clock and narrow-lane phase bias are brought into the ionosphere-free combination to fix the narrow-lane ambiguity. 
