@@ -148,7 +148,7 @@ The troposphere is the lower part of the atmosphere and is non-dispersive at fre
 
 $$
 \begin{cases}
-\mathrm{\Delta}\rho_{trop}=ZTD_{dry}·Mdry+ZTDwet·Mwet \tag{8}
+\mathrm{\Delta}\rho_{trop}=ZTD_{dry}·M_{dry}+ZTD_{wet}·M_{wet} \tag{8}
 \end{cases}
 $$
 
