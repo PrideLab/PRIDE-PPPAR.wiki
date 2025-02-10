@@ -127,7 +127,7 @@ The functions and usages of each module of PRIDE PPP-AR are shown below.
 
   | Command      | Description                                                  |
   | :----------- | :----------------------------------------------------------- |
-  | ${rinexobs}  | is RINEX observation file                                    |
+  | ${rinexobs}    | is RINEX observation file                                    |
   | ${rinexnav}  | is RINEX broadcast emphemeris file                           |
   | [-time]      | is optional, strat time(format:year/month/day/hour/minute/second) |
   | [-len]       | is optional, session time of data processing (Unit:s)        |
@@ -417,9 +417,9 @@ Figure 3 ***tedit*** algorithm flow. (The light blue columns indicate the constr
    Due to the instability of the receiver clock, the receiver clock error needs to be checked in advance, including the clock jump detection and gross error rejection. Construct the receiver clock jump test volume as follows:
 
 $$
-   \begin{cases}
-   R_{i,k}=(P_{i,k}-P_{i,k-1})-(L_{i,k}-L_{i,k-1}) \tag{1}
-   \end{cases}
+      \begin{cases}
+      R_{i,k}=(P_{i,k}-P_{i,k-1})-(L_{i,k}-L_{i,k-1}) \tag{1}
+      \end{cases}
 $$
 
    where, $i=1, 2$ denotes the frequency number; $k$ and $k-1$ denotes the adjacent non-rejected current and previous epochs. The magnitude of the clock jump check for all satellites in the current epoch is used to determine whether a receiver clock jump occurs in that epoch, and if it exists, the receiver clock jump correction is calculated to the original observation and recorded for subsequent data processing.
