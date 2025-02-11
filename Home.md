@@ -1,3 +1,7 @@
+<img 
+  src="https://github.com/PrideLab/PRIDE-PPPAR/blob/master/doc/PRIDE.png" 
+/>
+
 **<p align="center">Multi-GNSS Precise Point Positioning with Ambiguity Resolution**</p>
 
 **<p align="center">by**</p>
