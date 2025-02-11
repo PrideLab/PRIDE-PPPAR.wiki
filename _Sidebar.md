@@ -10,7 +10,7 @@
   * [Modules of PRIDE PPP-AR](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Program-structure-and-algorithm#modules-of-pride-ppp-ar)
   * [pdp3 batch script](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Program-structure-and-algorithm#pdp3-batch-script)
   * [Algorithms for each module](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Program-structure-and-algorithm#algorithms-for-each-module)
-* [Technical Aspects](https://github.com/onevcat/Kingfisher/wiki/SwiftUI-Support)
+* [Technical Aspects](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects)
   * [System Requirements](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#user-requirements)
   * [Installation Guide](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#installation-guide)
   * [File Specifications](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#file-specifications)
