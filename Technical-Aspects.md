@@ -332,7 +332,8 @@ where
 
 
 ![image32](https://github.com/user-attachments/assets/417e6322-d5c9-445f-88dc-5fab8f4805f1)
-Figure 14 Example of *plotkin.py*
+
+Figure 15 Example of *plotkin.py*
 
 #### Plots of residuals
 
@@ -352,7 +353,8 @@ where
 | png_filename | denotes the PNG format picture will be saved in plotres.sh, and the plotres.sh will plot all satellites contained in the ‘res’ file |
 
 ![image32](https://github.com/user-attachments/assets/b4e00b8f-f55e-43de-9c8f-6be12a4aea27)
-Figure 15 Example of *plotres.py*
+
+Figure 16 Example of *plotres.py*
 
 #### Plots of track
 
@@ -370,7 +372,8 @@ where
 | png_filename | is the PNG format picture name to be saved |
 
 ![image34](https://github.com/user-attachments/assets/12ca491c-7480-4dfb-9286-de9df901cae1)
-Figure 16. Example of plottrack.py
+
+Figure 17 Example of plottrack.py
 
 #### Plots of ZTD
 
@@ -388,7 +391,8 @@ where
 | png_filename | is the PNG format picture name to be saved |
 
 ![image35](https://github.com/user-attachments/assets/7ddf5e8f-dc81-4c08-be82-903fdcb0a4e0)
-Figure 17 Example of plotztd.py
+
+Figure 18 Example of plotztd.py
 
 #### Plots of LEO satellites positio time series
 
@@ -407,7 +411,8 @@ where
 | png_file | is the PNG format picture name to be saved                   |
 
 ![image36](https://github.com/user-attachments/assets/08490310-0475-49d0-a39f-d33601dea5f9)
-Figure 18 Example of plotkin2pso.sh
+
+Figure 19 Example of plotkin2pso.sh
 
 #### Prepare LEO satellites data and products
 
@@ -442,7 +447,8 @@ where
 | png_file | is the PNG format picture name to be saved |
 
 ![image37](https://github.com/user-attachments/assets/eea66397-0efd-47bb-b503-0d34e470a9f4)
-Figure 19 Example of plotmhm.py
+
+Figure 20 Example of plotmhm.py
 
 ### **Table Files**
 
@@ -457,7 +463,8 @@ The first method needs to get the tide coefficient information, some stations ma
 File names of PRIDE PPP-AR are defined in file “file_name”. The first column records keyword of output file and following it is the format of file name. In the format, YYYY denotes the year of processing and DDD denotes the day of year. SNAM denotes the station name. For example, “res_2020001_abmf” denotes the residual of station abmf in 1st, 2020. The format of “file_name” is as below.
 
 ![image38](https://github.com/user-attachments/assets/03c4a78c-d7c9-46d5-9c05-d5a81bbae54a)
-Figure 19 Format of ‘file_name’
+
+Figure 21 Format of ‘file_name’
 
 #### Global Terrain File
 
@@ -485,7 +492,8 @@ In this section: the package directory is path-to-software; the working director
 The usage of ***pdp3*** is shown in Figure 20. For more detailed information, you can entering ***pdp3*** at the terminal.
 
 ![image39](https://github.com/user-attachments/assets/cdda9c91-a550-49a4-a13d-0d901d0eaeff)
-Figure 20 *pdp3* script partial help information
+
+Figure 22 *pdp3* script partial help information
 
 Except for “**obs-file**”, all other options are optional, and the order of priority is, Command Line Parameters > Configuration File > Default Value. The option name must be entered correctly, and the input parameters can be entered in both upper and lower case, where **< >** indicates that the input parameter is required and **[ ]** indicates that the input parameter is optional. Options can be divided into three categories: (1) Mandatory options; (2) Common options; (3) Advanced options. The meaning of each option is as follows:
 
@@ -711,12 +719,14 @@ Choose the model ***FES2004*** (Figure AAAAAA), and leave the rest of the option
 
 
 ![image42](https://github.com/user-attachments/assets/72aad757-ca6a-408d-a464-a077278a7fd6)
-Figure 21 Ocean tide model
+
+Figure 23 Ocean tide model
 
 Then submit a task by add station coordinates as below at the website. When you get the oceanload coefficients through your email, append them to oceanload in “Table directory” as the original format(Figure 22).
 
 ![image43](https://github.com/user-attachments/assets/8dc9508f-438a-4f9b-b5bd-a3a1e0c0615a)
-Figure 22 Submitting the task
+
+Figure 24 Submitting the task
 
 **Step 5:** Calling ***pdp3*** for data processing.
 
@@ -756,7 +766,8 @@ For static single-day solution, enter -**m** or --**mode** option to specify the
    plotres.py res_2020001_abmf G01
    ```
 ![image44](https://github.com/user-attachments/assets/b415a297-5833-4336-a481-46ff6be6db60)
-Figure 23 Resdiuals of abmf, 001 day in 2020
+
+Figure 25 Resdiuals of abmf, 001 day in 2020
 
 #### Example 2: Kinematic solutions
 
@@ -784,7 +795,8 @@ It is sufficient to keep the default configuration parameters when processing ki
    plotkin.py kin_2021210_ccj2 enuts_ccj2
    ```
 ![image45](https://github.com/user-attachments/assets/9fbc3922-2b1b-47b1-9d78-538b1fb11b1b)
-Figure 24 Position time series of ccj2, 210 day in 2021
+
+Figure 26 Position time series of ccj2, 210 day in 2021
 
 #### Example 3: Seismic Data
 
@@ -808,7 +820,8 @@ The seismic data is the same as the dynamic solution, and each configuration par
    plotkin.py kin_2021210_ac12 enuts_ac12
    ``` 
 ![image46](https://github.com/user-attachments/assets/aa26fda8-dbc9-4631-9e27-d3ff85940832)
-Figure 25 Position time series of ac12, 210 day in 2021
+
+Figure 27 Position time series of ac12, 210 day in 2021
 
 #### Example 4: Using other products
 
@@ -854,7 +867,8 @@ When using other products, you should pay attention to whether to add PCO correc
 
    
 ![image47](https://github.com/user-attachments/assets/0efa064f-dc49-4c7d-8fb3-797b0222383f)
-Figure 26 Position time series of ccj2, 210 day in 2021
+
+Figure 28 Position time series of ccj2, 210 day in 2021
 
    
 
@@ -910,7 +924,8 @@ This example takes F mode as an example and downloads the corresponding precise 
 
    
 ![image48](https://github.com/user-attachments/assets/d0b3a368-e1aa-4827-b2f3-5118bc7bb762)
-Figure 27 ZTD time series of bako, 220 day in 2021
+
+Figure 29 ZTD time series of bako, 220 day in 2021
 
 #### Example 6: LEO satellite orbit calculation
 
@@ -939,7 +954,8 @@ The orbit calculation of LEO satellites is the same as the dynamic solution, and
    ```
 
 ![image49](https://github.com/user-attachments/assets/baac6f6c-ffa3-47d6-8eab-23dd6c19d3e0)
-Figure 28 Time series diagram of grace satellite's resolution accuracy on the 1 day of 2023
+
+Figure 30 Time series diagram of grace satellite's resolution accuracy on the 1 day of 2023
 
 #### Example 7: Adding stochasticrandom walk constraint induring position domaining
 
@@ -982,9 +998,12 @@ which has the specific meaning that the solution is performed in P-mode, with a 
    ```
    
    ![image50](https://github.com/user-attachments/assets/b0e47bc3-e9e6-4f06-bc4c-e927a2a0af43)
-   Figure 29 random walk constraint (0.0001 m/sqrt(s)) position sequence for abpo of 2024 001
+   
+   Figure 31 random walk constraint (0.0001 m/sqrt(s)) position sequence for abpo of 2024 001
+   
    ![image51](https://github.com/user-attachments/assets/422742c8-d2a1-4ecb-abc1-66e08a2034ad)
-   Figure 30 kinematic position sequence for abpo of 2024 001
+
+   Figure 32 kinematic position sequence for abpo of 2024 001
 
 
 #### Example 8: Cross-day solvinglution and docb product effectiveness testing
@@ -1008,5 +1027,6 @@ The software currently supports cross-day solution, using the -s and -e paramete
    ```
 
 ![image53](https://github.com/user-attachments/assets/39b98825-65c5-4b61-8476-6266b9912ae5)
-Figure 31 Time sequence plot of cross-day position on doy 178-179 in 2024 of bamf (half-hourly results before and after the day boundary)
+
+Figure 33 Time sequence plot of cross-day position on doy 178-179 in 2024 of bamf (half-hourly results before and after the day boundary)
 
