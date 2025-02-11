@@ -167,7 +167,7 @@ Figure 3 Header of solution files
 
 The values of float ambiguities are recorded in ‘amb’ file. Running ***arsig*** will call ‘amb’ file to obtain initial value of ambiguity. The results in the ‘amb’ file are: Pseudo Random Noise code(PRN), ionosphere-free(IF) float ambiguity, wide-lane(WL) float ambiguity, MjdS, MjdE, RMS(IF/WL), mean elevation angle during the valid time.
 
-<img width="431" alt="image19" src="https://github.com/user-attachments/assets/f38e5f86-ee93-425b-806f-902e333768f2" />
+<img width="677" alt="image19" src="https://github.com/user-attachments/assets/f38e5f86-ee93-425b-806f-902e333768f2" />
 
 Figure 4 The ambiguities (‘amb\_’) file
 
@@ -183,7 +183,7 @@ Figure 5 The integer ambiguities (‘cst\_’) file
 
 The parameters in the horizontal troposphere gradient (‘htg_’) file are: start time (GPS time), end time (GPS time), initial North-South troposphere gradient (m), North-South troposphere gradient correction (m), initial East-West troposphere gradient (m), East-West troposphere gradient correction (m).
 
-<img width="443" alt="image21" src="https://github.com/user-attachments/assets/7b989822-e787-47d8-bceb-386569d7b6f5" />
+<img width="677" alt="image21" src="https://github.com/user-attachments/assets/7b989822-e787-47d8-bceb-386569d7b6f5" />
 
 Figure 6 The horizontal troposphere gradient (‘htg_’) file
 
@@ -234,7 +234,7 @@ Figure 11 the phase residual of single satellite (‘stt_’) file
 
 The value of zenith tropospheric delay (ZTD) are record in ‘ztd’ file. The parameters in the ‘ztd’ file** are: epoch time, initial value of dry tropospheric delay (m), initial value of wet tropospheric delay (m), wet tropospheric delay correction (m).
 
-<img width="397" alt="image29" src="https://github.com/user-attachments/assets/6228d2cc-af1d-4107-b44d-8a27843030b7" />
+<img width="677" alt="image29" src="https://github.com/user-attachments/assets/6228d2cc-af1d-4107-b44d-8a27843030b7" />
 
 Figure 12 the zenith tropospheric delay (‘ztd_’) file
 
@@ -371,7 +371,7 @@ where
 | kin_filename | is the “kin” file                          |
 | png_filename | is the PNG format picture name to be saved |
 
-![image34](https://github.com/user-attachments/assets/12ca491c-7480-4dfb-9286-de9df901cae1)
+<img width="677" alt="image34" src="https://github.com/user-attachments/assets/12ca491c-7480-4dfb-9286-de9df901cae1" />
 
 Figure 17 Example of plottrack.py
 
