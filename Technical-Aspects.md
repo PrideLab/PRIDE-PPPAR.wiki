@@ -125,7 +125,7 @@ i.e. **bash, make, gfortran, wget**
 
 If you see the prompt shown in the picture below, the installation is completed normally.
 
-![image16](https://github.com/user-attachments/assets/1fcf51bb-0629-4175-b96d-0316f828cae6)
+<img width="677" alt="image16" src="https://github.com/user-attachments/assets/1fcf51bb-0629-4175-b96d-0316f828cae6" />
 
 Figure 1 successfully installed interface
 
@@ -210,7 +210,7 @@ Figure 8 The static station coordinate (‘pos_’) file
 
 The results of receiver clock are recorded in ‘rck’ file. In the file body, there are records of epoch time and receiver clock.
 
-<img width="479" alt="image25" src="https://github.com/user-attachments/assets/611792ff-e344-41ad-bf09-32a00c70602b" />
+<img width="830" alt="image25" src="https://github.com/user-attachments/assets/611792ff-e344-41ad-bf09-32a00c70602b" />
 
 Figure 9 The receiver clock offset correction (‘rck_’) file
 
