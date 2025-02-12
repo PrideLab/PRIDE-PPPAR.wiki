@@ -149,7 +149,7 @@ Table 3 PRIDE PPP-AR test examples
 
 ### **Solution Files**
 
-After successfully running the test script, the solution files will be moved to the “/example/result” directory, as shown in [Table 53](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#_ref90453436). The solution files of “static-24h-fixed” are shown in Figure 2.
+After successfully running the test script, the solution files will be moved to the “/example/result” directory, as shown in Table 3. The solution files of “static-24h-fixed” are shown in Figure 2.
 
 For the positioning results, the static solution stores it in the ‘pos_’ file, while the kinematic solution stores it in the ‘kin_’ file. Other kinematic solution files are consistent with static solution.
 
