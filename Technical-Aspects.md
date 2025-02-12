@@ -454,9 +454,9 @@ Figure 20 Example of plotmhm.py
 
 #### Ocean Tide Loading File
 
-As shown in Section AAAAAAAA , there are two strategies for the software's current tide correction, one is the conventional Scherneck method (modelled as FES2004), and the oceanload in the table file are the files needed for the first method. The second is to cite researcher ChuanYin Zhang's computational method, and the Love_load_cm.dat and FES2004S1.dat in the table file are the files needed for the second method.
+As shown in section [otl](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Program-structure-and-algorithm#otl) , there are two strategies for the software's current tide correction, one is the conventional Scherneck method (modelled as FES2004), and the oceanload in the table file are the files needed for the first method. The second is to cite researcher ChuanYin Zhang's computational method, and the Love_load_cm.dat and FES2004S1.dat in the table file are the files needed for the second method.
 
-The first method needs to get the tide coefficient information, some stations may havebe missing., If you need to get the tide coefficient information, you can submit the station coordinates to the website (http://holt.oso.chalmers.se/loading/) according to the need. Then the acquired data will be copied to the local tide coefficient file oceanload. site coordinates in *sit.xyz* can be used to acquire tide coefficient information. The parameters and format of these files are described on the website, and the submission method is described in section AAAAAAAA. In order to obtain ocean tide loading information, you can submit station coordinates to the website (http://holt.oso.chalmers.se/loading/) as required. Then copy the ocean-load information to your ocean tide loading file ocean-load. The station coordinates in *sit.xyz* can be used to calculate ocean tide loading information. The parameters and format of these files are described at the website.
+The first method needs to get the tide coefficient information, some stations may havebe missing., If you need to get the tide coefficient information, you can submit the station coordinates to the website (http://holt.oso.chalmers.se/loading/) according to the need. Then the acquired data will be copied to the local tide coefficient file oceanload. site coordinates in *sit.xyz* can be used to acquire tide coefficient information. The parameters and format of these files are described on the website, and the submission method is described in section [General operation steps](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#general-operation-steps).
 
 #### File Name Definition File
 
@@ -476,20 +476,20 @@ GPT3_1 is based on a 1 degree * 1 degree external grid file ('gpt3_1.grd') with 
 
 #### Configuration File Template
 
-Records the data processing strategy that is the basis for the operation of the software. Please refer to SCETION AAAAAAAAAAAA for specific details of the document.
+Records the data processing strategy that is the basis for the operation of the software. Please refer to section [Configuration file](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#configuration-file) for specific details of the document.
 
 ## **Quick Start and Program Execution**
 
 After the software installation is completed, the corresponding executable programs and data processing scripts will be stored in the system path ~/.PRIDE_PPPAR_BIN/*. Considering the previous command line form of **pdp3** and configuration file is more complex, some adjustments have been made to facilitate users to use PRIDE PPP-AR , but the software is still running based on the configuration file. Before you start, you need to know some considerations:
 
 1. Change the way the ***pdp3*** script runs, so that users can enter command line parameters according to their needs;
-2. As described in section AAAAAAAAAAAA Drawing Lines, the three configuration file templates under the software installation directory (**~/**.PRIDE_PPPAR_BIN /config_template) are used by default. If the users needs to modify the rest of the options in the configuration file, the configuration file template from the “table” directory can be used as the basis.
+2. As described in section [Installation and validation](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#installation-and-validation) Drawing Lines, the three configuration file templates under the software installation directory (**~/**.PRIDE_PPPAR_BIN /config_template) are used by default. If the users needs to modify the rest of the options in the configuration file, the configuration file template from the “table” directory can be used as the basis.
 
 In this section: the package directory is path-to-software; the working directory is path-to-project; the path to the directory where the RINEX observation files and broadcast ephemeris are located is path-to-data; the path to the configuration file is path-to-config; the observation files, broadcast ephemeris and configuration files are: RINEXo, RINEXn and config respectively.
 
 ### **Usage of pdp3**
 
-The usage of ***pdp3*** is shown in Figure 20. For more detailed information, you can entering ***pdp3*** at the terminal.
+The usage of ***pdp3*** is shown in Figure 22. For more detailed information, you can entering ***pdp3*** at the terminal.
 
 ![image39](https://github.com/user-attachments/assets/cdda9c91-a550-49a4-a13d-0d901d0eaeff)
 
@@ -566,7 +566,7 @@ Except for “**obs-file**”, all other options are optional, and the order of 
 
 ### **Configuration file**
 
-As mentioned above, there is a configuration file template in the “path-to-software/table” directory, which is used to record the data processing policy of PRIDE PPP-AR. The command-line parameters described in section AAAAAAAAAAAAAA are equivalent to specifying the configuration options in the configuration file, and the users can modify the configuration information through the configuration file. If no command-line parameters are entered and a configuration file is specified, the corresponding configuration options in the configuration file will be matched. The configuration file uses the “**Keyword=Value**” format to record the various options. For enumerated values, the optional value is an enumerated label (NO, YES, etc.). The text after “!” in a line is considered a comment. The configuration file is divided into the following parts: Global processing options and file path settings, parameter model options, fixed ambiguity options, satellite list and its weights, and station processing options
+As mentioned above, there is a configuration file template in the “path-to-software/table” directory, which is used to record the data processing policy of PRIDE PPP-AR. The command-line parameters described in section [Usage of pdp3](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#usage-of-pdp3) are equivalent to specifying the configuration options in the configuration file, and the users can modify the configuration information through the configuration file. If no command-line parameters are entered and a configuration file is specified, the corresponding configuration options in the configuration file will be matched. The configuration file uses the “**Keyword=Value**” format to record the various options. For enumerated values, the optional value is an enumerated label (NO, YES, etc.). The text after “!” in a line is considered a comment. The configuration file is divided into the following parts: Global processing options and file path settings, parameter model options, fixed ambiguity options, satellite list and its weights, and station processing options
 
 #### Global processing options and file path settings
 
@@ -574,7 +574,7 @@ The command line options corresponding to each configuration option in this sect
 
 - **Frequency combination** = **Default**
 
-  The corresponding ***pdp3*** command line parameter for frequency combination is **-frq** or **--frequency**. Specify the frequency composition of ionospheric composite observations. Default "means using the default value" G12 R12 E15 C26 J12 ". If you want to set different frequency combinations, please refer to [Table 5-4](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#mergeformat).
+  The corresponding ***pdp3*** command line parameter for frequency combination is **-frq** or **--frequency**. Specify the frequency composition of ionospheric composite observations. Default "means using the default value" G12 R12 E15 C26 J12 ". If you want to set different frequency combinations, please refer to Table 4.
 
 - **Interval**= **Default**
 
@@ -598,7 +598,7 @@ The required precision product classification is stored in a subdirectory of the
 
 ***Note:*** the Rinex directory in the previous version's configuration file was replaced by the last option in ***pdp3***, which stores the observation file and broadcast ephemeris. Therefore, users need to ensure that they enter the correct path and observation file name (they can use the Tab key to fill in the path to prevent input errors).
 
-After that is the product name section, which are Satellite orbit. Satellite Clock, ERP, Quaternions and Code/phase bias, "Default" means use the default product, related information can refer to the end of section AAAAAA and [Appendix A](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#mergeformat). If you want to use other products, you need to decompress them and place them in the "Product directory/common" directory. Then change the corresponding product name in the configuration file from "Default" to the actual file name. If there is no quaternions product, you can change Quaternions to "none"; if you don't need ambiguity resolution, you don't need the code/phase bias product, and you can change Code/phase bias to "none". Note that multi-day processing should include all days of product filenames, separated by spaces.
+After that is the product name section, which are Satellite orbit. Satellite Clock, ERP, Quaternions and Code/phase bias, "Default" means use the default product, related information can refer to the end of section [pdp3 batch script](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Program-structure-and-algorithm#pdp3-batch-script) and [Appendix A](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Appendix-A.-Required-external-files). If you want to use other products, you need to decompress them and place them in the "Product directory/common" directory. Then change the corresponding product name in the configuration file from "Default" to the actual file name. If there is no quaternions product, you can change Quaternions to "none"; if you don't need ambiguity resolution, you don't need the code/phase bias product, and you can change Code/phase bias to "none". Note that multi-day processing should include all days of product filenames, separated by spaces.
 
 #### Parameter model options
 
@@ -628,7 +628,7 @@ There are six configuration options in this section:
 
 - **Tides** = **Default**
 
-  Remove any of them to shut it down, or changed to NON if not correcting tidal errors. The corresponding command line option is -**toff** or--**tide**-**off** . Among them, the ocean tide correction needs to be interpolated according to the oceanload file under the Table directory. If “*##warning (oceanload_coef): no ocean load coefficients* for” is prompted in the output ***lsq*** part of the screen or the head of the result file shows that the ocean tide correction is not carried out, update the oceanload file according to **step 3** of section [5.4.3](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#mergeformat) and solve again
+  Remove any of them to shut it down, or changed to NON if not correcting tidal errors. The corresponding command line option is -**toff** or--**tide**-**off** . Among them, the ocean tide correction needs to be interpolated according to the oceanload file under the Table directory. If “*##warning (oceanload_coef): no ocean load coefficients* for” is prompted in the output ***lsq*** part of the screen or the head of the result file shows that the ocean tide correction is not carried out, update the oceanload file according to **step 3** of section [General operation steps](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#general-operation-steps) and solve again
 
 - **Multipath** = **Default**
 
@@ -703,11 +703,11 @@ Leave the default values in the station list except for the configuration option
 
 After installation and verification, let's start the PPP data processing! The general steps when using PRIDE PPP-AR for data processing are:
 
-**Step 1:** Make sure you have the software installed. For the method of installing software, see section [5.2.2](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#mergeformat).
+**Step 1:** Make sure you have the software installed. For the method of installing software, see section [Installation and validation](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#installation-and-validation).
 
-**Step 2:** Refer to section [5.4.1](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#_ref96004560) and section [5.4.2](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#_ref96004567), if you want to modify other configuration options in addition to the command line options, modify the configuration file based on the configuration file template in the “example” directory in the software package.
+**Step 2:** Refer to section [Usage of pdp3](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#usage-of-pdp3) and section [Configuration file](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#configuration-file), if you want to modify other configuration options in addition to the command line options, modify the configuration file based on the configuration file template in the “example” directory in the software package.
 
-**Step 3:** In case of non-networked solving, it is necessary to prepare in advance the external files to be downloaded and place them in the corresponding directories. This includes precision products, partial table files and broadcast ephemeris, refer to the last part of Section [4.3](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#_ref95988684) and [Appendix A](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#appendixa).
+**Step 3:** In case of non-networked solving, it is necessary to prepare in advance the external files to be downloaded and place them in the corresponding directories. This includes precision products, partial table files and broadcast ephemeris, refer to the last part of Section [pdp3 batch script](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Program-structure-and-algorithm#pdp3-batch-script) and [Appendix A](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Appendix-A.-Required-external-files).
 
 **Step 4: [Optional choice for stations offshore]** Get Ocean tide loading parameters using the coordinates in ***sit.xyz*** according to the website (http://holt.oso.chalmers.se/loading/), or you can calculate the station coordinates by ***spp***, such as
 
@@ -715,14 +715,14 @@ After installation and verification, let's start the PPP data processing! The ge
 spp -trop saas path-to-data/RINEXo path-to-data/RINEXn
 ```
 
-Choose the model ***FES2004*** (Figure AAAAAA), and leave the rest of the options as default.
+Choose the model ***FES2004*** (Figure 23), and leave the rest of the options as default.
 
 
 ![image42](https://github.com/user-attachments/assets/72aad757-ca6a-408d-a464-a077278a7fd6)
 
 Figure 23 Ocean tide model
 
-Then submit a task by add station coordinates as below at the website. When you get the oceanload coefficients through your email, append them to oceanload in “Table directory” as the original format(Figure 22).
+Then submit a task by add station coordinates as below at the website. When you get the oceanload coefficients through your email, append them to oceanload in “Table directory” as the original format(Figure 24).
 
 ![image43](https://github.com/user-attachments/assets/8dc9508f-438a-4f9b-b5bd-a3a1e0c0615a)
 
@@ -874,7 +874,7 @@ Figure 28 Position time series of ccj2, 210 day in 2021
 
 #### Example 5: Preparing external files while offline
 
-Processing data in offline mode requires prior preparation of external files, download links refer to the end of section [4.3](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#_ref95988684). As in Example 4, the downloaded precision products need to be sorted into the respective subdirectories.
+Processing data in offline mode requires prior preparation of external files, download links refer to the end of section [pdp3 batch script](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Program-structure-and-algorithm#pdp3-batch-script). As in Example 4, the downloaded precision products need to be sorted into the respective subdirectories.
 
 **Required external files:**
 
@@ -965,7 +965,7 @@ To add stochasticrandom walk constraint during positioningin position domain, th
 pdp3 -m <charp[length] [constraint]>
 ```
 
-Where -m is the mode setting, char is the mode option (S/P/K/F/L), length is the time length, and constraint is the magnitudevalue of the constraint in m/sqrt(s), the default is 0.01m/sqrt(s). For the specific usage of each parameter of the pdp3 command, refer to [5.4.1](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#_ref96004560).
+Where -m is the mode setting, char is the mode option (S/P/K/F/L), length is the time length, and constraint is the magnitudevalue of the constraint in m/sqrt(s), the default is 0.01m/sqrt(s). For the specific usage of each parameter of the pdp3 command, refer to [Usage of pdp3](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#usage-of-pdp3).
 
 A common setting for observation filesdata with a 30s sampling rate is 
 
@@ -1014,7 +1014,7 @@ The software currently supports cross-day solution, using the -s and -e paramete
 
 2. Data preparation. Users are requested to prepare their own observation data from doy 027-028 in 2024 of abamf, and place them in the Pratice8 folder;
 
-3. Open the terminal, switch to the "Practice/Practice8" directory, and enter the following command to start data processing (refer to Section [5.4.1](https://file+.vscode-resource.vscode-cdn.net/e%3A/bug/PRIDE-PPPAR-master/doc/PRIDE PPP-AR v3.0 manual-en-1222.md#_ref96004560) for the detailed explanation of the command);
+3. Open the terminal, switch to the "Practice/Practice8" directory, and enter the following command to start data processing (refer to Section [Usage of pdp3](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#usage-of-pdp3) for the detailed explanation of the command);
 
    ```shell
    pdp3 -s 2024/17827 20:00:00 -e 2024/17928 04:00:00 -sys GEC abamf1780270.24o
