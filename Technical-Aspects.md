@@ -1,5 +1,3 @@
-The website is under maintenance
-
 ## **User Requirements**
 
 ### **System Requirements**
