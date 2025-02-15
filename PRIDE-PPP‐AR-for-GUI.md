@@ -1,5 +1,3 @@
-The website is under maintenance
-
 ## **Overview**
 
 ### **The difference between the GUI version and the CUI version**
