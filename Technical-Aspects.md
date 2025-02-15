@@ -512,7 +512,8 @@ Except for “**obs-file**”, all other options are optional, and the order of 
 - -**frq** , --**frequency :** select frequency to from ionosphere-free combination. The optional frequencies for GPS system include L1/L2/L5, GLONASS system includes L1/L2, Galileo system includes E1/E5a/E6/E5b/E5, BDS system includes B1C/B1I/B2a/B3/B2b/B2, and QZSS system includes L1/L2/L5/L6. Follow the rule of "system + frequency-label 1 + frequency-label 2" when using. The corresponding relationship between frequency-label and system frequency is shown in Table 4.
 
   Table 4 Corresponding relationship between frequency-label and system frequency
-  
+  ![1739582676748](https://github.com/user-attachments/assets/bfc42b9f-4863-4303-8cdf-23785063f350)
+
 
   ***Note:*** When selecting frequencies, it is necessary to consider the frequency spacing of the selected frequency, which will affect the positioning performance of the linear combination composed of them. The default combination is "G12 R12 E15 C26 J12".
 
