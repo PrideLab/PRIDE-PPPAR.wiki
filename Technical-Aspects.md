@@ -135,13 +135,13 @@ Five examples are conducted by script ***test.sh***. ‘**static**’ mode denot
 
 Table 3 PRIDE PPP-AR test examples
 
-|       **Examples**        |               **Content**                |
-| :-----------------------: | :--------------------------------------: |
-|     static-24h-fixed      |      Daily static solution, PPP-AR       |
-|    kinematic-24h-fixed    |     Daily kinematic solution, PPP-AR     |
-| kinematic-1h-fixed-LAMBDA | Hourly kinematic solution, PPP-AR LAMBDA |
-| highrate-1h-fixed-LAMBDA  |        High-rate solution, PPP-AR        |
-|      tropo-24h-fixed      |   Daily tropospheric solution, PPP-AR    |
+|       **Examples**        |                   **Content**                   |
+| :-----------------------: | :---------------------------------------------: |
+|     static-24h-fixed      |          Daily static solution, PPP-AR          |
+|    kinematic-24h-fixed    |         Daily kinematic solution, PPP-AR        |
+| kinematic-1h-fixed-LAMBDA | Hourly kinematic solution, PPP-AR LAMBDA and AI |
+| highrate-1h-fixed-LAMBDA  |     High-rate solution, PPP-AR LAMBDA and AI    |
+|      tropo-24h-fixed      |       Daily tropospheric solution, PPP-AR       |
 
 ## **File Specifications**
 
@@ -551,7 +551,7 @@ Except for “**obs-file**”, all other options are optional, and the order of 
 
 - -twnd , --time-window : processing time window in seconds, for not standard or super high rate RINEX observation file. The range is 0.0001~1.
 
-- -**x ,** --**fix**-**method :** ambiguity resolution method. Options include: (1) rounding method; (2) LAMBDA method. The default Ambiguity resolution method is LAMBDA method when the processing time is less than 6 hours, otherwise it is the rounding method. The LAMBDA method should be used when the processing time is short, otherwise the rounding method should be used.
+- -**x <num>,** --**fix**-**method <num>:** ambiguity resolution method. Options include: (1) rounding method; (2) LAMBDA method, and use the ratio test for validation; (3) LAMBDA method, and use AI for validation. The default ambiguity resolution method is LAMBDA and AI method when the processing time is less than 6 hours, otherwise the rounding method is used. The LAMBDA and AI method should be used when the processing time is short, otherwise the rounding method should be used.
 
 - -**z <char[length] [num]>**, --**ztd <char[length] [num]>:** the zenith tropospheric delay model and the corresponding process noise parameters (optional). The zenith tropospheric delay model options include: (1) p60/P60: PWC:60, estimated every 1h, where the estimated duration (60) is customizable (needs to be greater than or equal to 60); (2) s/S: STO, stochastic walk noise. This option defaults to sto when not entered, The corresponding process noise parameters are in units of m/sqrt(s) and 0.02m/sqrt( h), the range is 0~10. STO corresponds to the default value of 0.0004 when the process noise parameter is not entered, and PWC corresponds to the default value of 0.02m/sqrt(h).
 
@@ -644,6 +644,10 @@ There are two main configuration options to note in this section, the others can
 - **Ambiguity duration** =**600**
 
   Single-difference satellite pair co-viewing time length required for ambiguity resolution.
+
+- **AI Ambiguity validation** = **YES**
+
+  Ambiguity validation method, the corresponding command line option is **-x** or **--fix-method**. "YES" means using AI method for ambiguity validation. "NO" means using ratio test for ambiguity validation. The value of the ratio test is determined by the configuration options of **Critical search**.
 
 - **Cutoff elevation** =**15**
 
