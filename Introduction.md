@@ -12,6 +12,7 @@ The open-source software PRIDE PPP-AR introduced in this article can be download
 - Geng J, Mao S. Massive GNSS network analysis without baselines: Undifferenced ambiguity resolution. J. Geophys. Res. 2021, 126(10), e2020JB021558. doi:10.1029/2020JB021558
 - ZENG J, GENG J, LI G, et al. Improving cycle slip detection in ambiguity-fixed precise point positioning for kinematic LEO orbit determination[J/OL]. GPS Solutions, 2024, 28(3): 135. doi:10.1007/s10291-024-01639-1.
 - Geng, J., Zhang, H., Li, G. et al. Multipath mitigation for GPS/Galileo/BDS-3 precise point positioning with overlap-frequency signals. Satell Navig 5, 22 (2024). https://doi.org/10.1186/s43020-024-00144-7
+- Guo J, Geng J (2025). Integer ambiguity validation through machine learning for precise point positioning. Satellite Navigation, 14(6). doi:10.1186/s43020-025-00167-8
 
 ## **Features**
 
@@ -33,7 +34,8 @@ PRIDE PPP-AR aims at post-processing of multi-GNSS data for the science communit
 1) Timely data processing with rapid (RAP) products and real-time archived (RTS) products.
 1) Use oceanload correction module supported by Chinese Academy of Surveying and Mapping to enable oceanload correction without oceanload coefficient;
 1) determine whether cross-day ambiguities need to be truncated according to the bias-SINEX file DOCB data block;
-1) Support multipath modeling and compensation for static measurement stations.
+1) Support multipath modeling and compensation for static measurement stations;
+1) Support the use of AI to validate the ambiguity resolution.
 
 ## **Contact Us**
 
