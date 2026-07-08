@@ -75,7 +75,11 @@
 - NewSupport random walk constraint between epochs in position domain constraint function between positional calendar elements infor  P-mode.
 - Added function to determine whether cross-day ambiguitiesy needs to be truncated according to the bias-SINEX file DOCB data block.module
 
-**14. 20254-01-06 (v3.1.0)**
+**14. 2025-01-06 (v3.1)**
 
-- Release of PRIDE PPP-AR v3.1.0
+- Release of PRIDE PPP-AR v3.1
 - Add mhm module and corresponding command-line options, supporting multipath  modeling and compensation for multiple constellations.
+
+**15. 2025-10-20 (v3.2)**
+
+- A machine learning-based model is adopted by default for ambiguity validation.
