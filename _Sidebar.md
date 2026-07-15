@@ -35,7 +35,7 @@
     * [Installation and validation](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#installation-and-validation)
   * [File Specifications](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#file-specifications)
     * [Solution Files](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#solution-files)
-    * [Usage of result data processing scripts/programs](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#usage-of-result-data-processing-scriptsprograms)
+    * [Usage of auxiliary processing scripts/programs](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#usage-of-result-data-processing-scriptsprograms)
     * [Table Files](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#table-files)
   * [Quick Start and Program Execution](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#quick-start-and-program-execution)
     * [Usage of pdp3](https://github.com/PrideLab/PRIDE-PPPAR/wiki/Technical-Aspects#usage-of-pdp3)
