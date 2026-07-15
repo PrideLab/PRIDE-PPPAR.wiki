@@ -254,7 +254,7 @@ The MHM model is recorded in the ‘mhm\_’ file. In the header section, "STATI
 
 Figure 14 the MHM model (‘mhm\_’) file
 
-### **Usage of result data processing scripts/programs**
+### **Usage of auxiliary scripts/programs**
 
 #### Note
 
